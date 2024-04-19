@@ -4,8 +4,10 @@ This page lists all different types of help requests that our end users might re
 * College Admissions
 * Cooking
 * Education
+* Finance
 * Food
 * Gardening
+* Investing
 * Medical
   * Brain
   * Eye
@@ -14,4 +16,5 @@ This page lists all different types of help requests that our end users might re
   * Hand
 * School Admissions
 * Sports
+* Stocks
 
