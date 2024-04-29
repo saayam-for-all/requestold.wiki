@@ -48,3 +48,15 @@ This contains required endpoints for creating, updating, and retrieving help req
 
 ## ToDos
 -	Update with AWS step functions.
+
+## Flow Diagram (.PNG)
+This contains flow diagram of processing of the help request.
+Please refer to Embed-diagrams (https://github.com/jgraph/drawio/wiki/Embed-Diagrams) documentation from GitHub to read/write this image.
+
+![Saayam-Request-Service-Flow-User Request Handler Service drawio](https://github.com/saayam-for-all/request/assets/43979219/23350ff2-384d-450a-af02-319c403da9fe)
+
+![Saayam-Request-Service-Flow-Use Case - New User Request drawio](https://github.com/saayam-for-all/request/assets/43979219/52cdcdd5-ed61-40b5-9837-5af0b3907200)
+
+
+
+ 
