@@ -53,7 +53,20 @@ This contains required endpoints for creating, updating, and retrieving help req
 This contains flow diagram of processing of the help request.
 Please refer to Embed-diagrams (https://github.com/jgraph/drawio/wiki/Embed-Diagrams) documentation from GitHub to read/write this image.
 
-![Saayam-Request-Service-Flow-User Request Handler Service drawio](https://github.com/saayam-for-all/request/assets/43979219/73a21e8e-c3c1-4833-92fc-27166081f031)
+![image](https://github.com/saayam-for-all/request/assets/43979219/0a79b4c2-8065-4249-a360-81dae1ae9fdf)
+
+
+![image](https://github.com/saayam-for-all/request/assets/43979219/d392d759-18b0-42f3-bfca-b04665fe8439)
+
+
+![image](https://github.com/saayam-for-all/request/assets/43979219/2fc2bdd1-5085-4908-840a-a701e7f270b7)
+
+
+![image](https://github.com/saayam-for-all/request/assets/43979219/05c46be7-754a-4972-9834-cefa8b988022)
+
+
+![image](https://github.com/saayam-for-all/request/assets/43979219/69ebd181-df82-47b4-b6ff-32e5ef1e4ae3)
+
 
 ![Saayam-Request-Service-Flow-Use Case - New User Request drawio](https://github.com/saayam-for-all/request/assets/43979219/52cdcdd5-ed61-40b5-9837-5af0b3907200)
 
