@@ -15,10 +15,11 @@ This page lists all different types of help requests that our end users might re
 * Matrimonial
 * Medical
   * Brain
+  * Depression
   * Eye
+  * Hand
   * Head
   * Leg
-  * Hand
 * School
 * Shopping
 * Sports
